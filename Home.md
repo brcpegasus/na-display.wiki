@@ -8,6 +8,7 @@ The following scenario:
 * The outdated device is capable to display a web page and to perform a refresh regularly (e.g. by Meta-refresh tag).
 
 The following steps need to be done:
+
 1. Create an app at https://dev.netatmo.com/
 
 2. Enter credentials at class de.stephanus.netatmo.controller.NetAtmoIntegrator --> Method authenticate/refreshAuthentication.
