@@ -9,9 +9,13 @@ The following scenario:
 
 The following steps need to be done:
 1. Create an app at https://dev.netatmo.com/
+
 2. Enter credentials at class de.stephanus.netatmo.controller.NetAtmoIntegrator --> Method authenticate/refreshAuthentication.
+
 3. Compile and deploy application at a running Java application server which is reachable by the device (e.g. on an Rasperry Pi in the local area network).
+
 4. Open page http://<server host>/na-display/index.jsp
+
 5. Page will be reloaded every 5 minutes (unless you change the intervall in the JSP-file). In the documentation there is a hint that the weather station is updating the data at the Netatmo-servers only every 10 minutes, so shorter intervalls are not usefull.
 
 Possibly it helps others too that buy this interesting weather station but need a display for it.
